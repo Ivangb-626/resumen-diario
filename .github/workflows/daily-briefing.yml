@@ -2,8 +2,8 @@ name: Resumen diario
 
 on:
   schedule:
-    - cron: "0 8 * * *"
-      timezone: "Europe/Berlin"
+    - cron: "0 9 * * *"
+      timezone: "Europe/Madrid"
   workflow_dispatch:
 
 permissions:
