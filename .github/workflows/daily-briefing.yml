@@ -1,9 +1,8 @@
 name: Resumen diario
 
 on:
-  schedule:
-    - cron: "0 9 * * *"
-      timezone: "Europe/Madrid"
+  # El envío automático se centraliza en la tarea diaria de ChatGPT.
+  # Se conserva la ejecución manual bajo demanda.
   workflow_dispatch:
 
 permissions:
